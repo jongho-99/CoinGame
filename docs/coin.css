@@ -1,0 +1,312 @@
+/* Reset & Base */
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 15pt;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #fff;
+}
+
+
+#top {
+    display: flex;
+    flex : 1 1 auto;
+    padding: 1rem;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#top > a {
+    text-decoration: none;
+    color: white;
+}
+
+
+h1,h2, h3 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    text-align: center;
+    color: #ccc;
+}
+
+/* Header */
+header {
+    padding: 2rem;
+    background-color: #1f1f1f;
+    border-bottom: 1px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+header > #inside {
+    width: 100%;
+    background-color: #1f1f1f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 15pt;
+}
+
+#start {
+    width: 100px;
+    height: 50px;
+    font-size: 13pt;
+    font-weight: 500;
+    background-color: gainsboro;
+    border-radius: 8%;
+}
+
+#start:hover {
+    border: 3px solid red;
+}
+
+/* Main Layout */
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+#info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+#info > button {
+    width: 150px;
+    height: 50px;
+    border-radius: 8%;
+    border: 3px solid seashell;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#wrap-section {
+    display: flex;
+    gap: 2rem;
+    width: 100%;
+}
+
+
+/* Coin Table */
+.coin-section {
+    width: 30%;
+}
+
+.coin-table {
+    width: 100%;
+    height: 80%;
+    border-collapse: collapse;
+    background-color: #1a1a1a;
+}
+
+.coin-table th,
+.coin-table td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+.coin-table tr:hover {
+    background-color: #292929;
+    cursor: pointer;
+}
+
+.coin.selected {
+    background-color: #333 !important;
+}
+
+.rate {
+
+}
+
+.up {
+    color: #00ff88;
+}
+
+.down {
+    color: #ff5555;
+}
+
+
+/* Graph Section */
+.graph-section {
+    width: 70%;
+    background-color: #1a1a1a;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+/* Trade Section */
+.trade-section {
+    background-color: #1f1f1f;
+    padding: 2rem;
+    border-top: 1px solid #333;
+}
+
+.print {
+    margin-bottom: 1rem;
+    color: #0f0;
+    font-weight: bold;
+}
+
+.tradelog {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.tradelog li {
+    padding: 0.5rem;
+    border-bottom: 1px solid #333;
+}
+
+ /* 모달 스타일 */
+.modal {
+    display: none; /* 기본적으로 숨김 */
+    position: fixed;
+    z-index: 999; /* 화면 가장 위에 */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* 검은색 배경 */
+    padding-top: 300px;
+}
+
+.modal-content {
+    background-color: #1f1f1f;
+    margin: auto;
+    padding: 20px;
+    border-radius: 5px;
+    width: 80%;
+    max-width: 400px;
+    color: #ffffff; /* 텍스트 색상 */
+    font-size: 18px;
+    text-align: center;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: #000;
+    text-decoration: none;
+}
+
+#timer.warning {
+    animation: blinkEffect 1s infinite; /* 1초에 한 번씩 애니메이션을 반복 */
+}
+
+/* 애니메이션 정의 */
+@keyframes blinkEffect {
+    0% {
+        color: red;
+    }
+    50% {
+        color: red;
+    }
+    100% {
+        color: red;
+    }
+}
+#bs {
+    flex: 1 1 auto;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+#bs button {
+    width: 50%;
+    height: 60%;
+    font-size: 18px;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+#bs > #btn_buy {
+    background-color: red;
+}
+
+
+#bs button:hover {
+    border: 3px solid white;
+}
+
+.selected {
+    border: 3px solid white;
+}
+
+.tradelog {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.tradelog li {
+    font-size: 15pt;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* 거래 내역 리스트 아이템 스타일 */
+.trade-log-item {
+    font-size: 16px;
+    color: white; 
+    background-color: #121212;
+    width: 50%;
+    padding: 10px; 
+    margin-bottom: 10px;
+    border-radius: 5px; 
+    transition: background-color 0.3s ease;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.trade-log-item-part {
+    margin: 0 15px;  
+}
+
+
+.trade-log-item:hover {
+    border: 3px solid white
+}
+
